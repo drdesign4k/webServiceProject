@@ -1,6 +1,7 @@
 # Java and Maven
 backend/target/
 backend/build/
+*.log
 
 # IDE files
 **/.classpath
@@ -9,14 +10,28 @@ backend/build/
 **/.settings/
 **/.apt_generated/
 **/.apt_generated_tests/
-.idea/
+**/.idea/
 *.iml
 
 # Local configuration and secrets
 .env
 .env.*
 !.env.example
-**/application-local.properties
+**/application-local.*
+**/application-dev.*
+**/application-prod.*
+**/application-secret*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+**/key.properties
+**/google-services.json
+**/GoogleService-Info.plist
+**/secrets.*
 
 # Operating system
 .DS_Store

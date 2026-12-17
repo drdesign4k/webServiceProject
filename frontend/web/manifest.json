@@ -1,11 +1,11 @@
 {
-    "name": "web_service_frontend",
-    "short_name": "web_service_frontend",
+    "name": "Gestion scolaire",
+    "short_name": "Gestion scolaire",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Application Flutter de gestion scolaire.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
