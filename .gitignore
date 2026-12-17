@@ -1,0 +1,23 @@
+# Java and Maven
+backend/target/
+backend/build/
+
+# IDE files
+**/.classpath
+**/.factorypath
+**/.project
+**/.settings/
+**/.apt_generated/
+**/.apt_generated_tests/
+.idea/
+*.iml
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# Operating system
+.DS_Store
+Thumbs.db
